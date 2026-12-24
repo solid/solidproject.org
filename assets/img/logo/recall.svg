@@ -1,0 +1,15 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#c)">
+<rect width="256" height="256" rx="61.44" fill="#F6F4FC"/>
+<g filter="url(#f)"><ellipse cx="128" cy="171.516" rx="102.4" ry="64" fill="url(#p0)"/></g>
+<path d="M128 35.2031C160.27 35.2033 187.467 56.9158 195.783 86.5283C225.831 88.4763 249.6 113.465 249.601 144.006C249.601 175.817 223.812 201.606 192 201.606C190.238 201.606 188.494 201.526 186.772 201.371C176.949 224.097 154.332 240 128 240C104.07 240 83.2075 226.866 72.2275 207.413C69.5405 207.797 66.7933 207.997 64 207.997C32.1886 207.997 6.40039 182.208 6.40039 150.396C6.40059 120.366 29.3823 95.7034 58.7178 93.0361C64.6434 60.1514 93.4085 35.2031 128 35.2031Z" fill="url(#p1)"/>
+<rect x="91.1992" y="116.484" width="19.2" height="38.4" rx="9.6" fill="white"/>
+<rect x="145.6" y="116.484" width="19.2" height="38.4" rx="9.6" fill="white"/>
+</g>
+<defs>
+<filter id="f" x="-14.4" y="67.5" width="284.8" height="208" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+<linearGradient id="p0" x1="25.6" y1="171.5" x2="230.4" y2="171.5" gradientUnits="userSpaceOnUse"><stop stop-color="#FF8F85" stop-opacity="0.55"/><stop offset="0.55" stop-color="#AD78FF" stop-opacity="0.55"/><stop offset="1" stop-color="#669EFF" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="p1" x1="16.13" y1="92.55" x2="185.65" y2="243.53" gradientUnits="userSpaceOnUse"><stop stop-color="#FF8F85"/><stop offset="0.55" stop-color="#AD78FF"/><stop offset="1" stop-color="#669EFF"/></linearGradient>
+<clipPath id="c"><rect width="256" height="256" rx="61.44" fill="white"/></clipPath>
+</defs>
+</svg>
