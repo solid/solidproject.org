@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- The sun on the horizon from the Chronicle wordmark (sheet 372:10), on Chronicle's paper, at app icon size. -->
+  <rect width="512" height="512" rx="112" fill="#fbf7f2"/>
+  <g transform="translate(120 160) scale(8)">
+    <path d="M4 17a13 13 0 0 1 26 0Z" fill="#e2684a"/>
+    <rect x="0" y="18" width="34" height="2.5" rx="1.25" fill="#1e1b18"/>
+  </g>
+</svg>
